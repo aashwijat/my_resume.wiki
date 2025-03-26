@@ -1,1 +1,1 @@
-This is a Custom Footer
+Let's Go [[Home]]
