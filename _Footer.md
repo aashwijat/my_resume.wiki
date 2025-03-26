@@ -1,1 +1,1 @@
-####This is a Custom Footer
+This is a Custom Footer
